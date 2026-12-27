@@ -1,9 +1,14 @@
 .DS_Store
 __pycache__/
 
-# large model output and KPP Standalone samples (archive separately, e.g. Zenodo)
-discover_data/
-kpp_standalone_data/samples/
+# large model output: archived separately; folders kept with .gitkeep
+discover_data/**/*.nc4
+discover_data/old_data/
+discover_data/old_discover_notebook_figs/
+
+# KPP Standalone samples: archived separately; folder kept with .gitkeep
+kpp_standalone_data/samples/*
+!kpp_standalone_data/samples/.gitkeep
 
 # KPP Standalone build products
 kpp_standalone/*.o
