@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+
+# large model output: archived separately; folders kept with .gitkeep
+discover_data/**/*.nc4
+discover_data/old_data/
+discover_data/old_discover_notebook_figs/
+
+# KPP Standalone samples: archived separately; folder kept with .gitkeep
+kpp_standalone_data/samples/*
+!kpp_standalone_data/samples/.gitkeep
+
+# KPP Standalone build products
+kpp_standalone/*.o
+kpp_standalone/*.mod
+kpp_standalone/*.exe
+
+# outputs written next to the executable before outputs moved to standalone_output/
+kpp_standalone/*.csv
+
+# large Experiment 3 outputs
+kpp_standalone_data/standalone_output/Experiment3_*.csv
+
+# written by Figure3.py
+plotting_and_analysis/GC_unipartite_edgelist.csv
