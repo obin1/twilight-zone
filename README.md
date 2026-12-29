@@ -1,6 +1,6 @@
 # twilight-zone
 
-This repository contains the code and data to reproduce the figures and KPP Standalone experiments in:
+This repository contains the code used to generate the figures and KPP Standalone experiments in:
 
 > Sturm et al., *Chemistry in the twilight zone: a species-level assessment of numerical stiffness to address a computational bottleneck in global atmospheric composition forecasts*, submitted to JAMES.
 
